@@ -1,0 +1,51 @@
+# ==========================================
+# FCNBUY robots.txt
+# ==========================================
+
+# Google
+User-agent: Googlebot
+Allow: /
+
+# Bing
+User-agent: Bingbot
+Allow: /
+
+# Perplexity Search
+User-agent: PerplexityBot
+Allow: /
+
+# Perplexity User Fetch
+User-agent: Perplexity-User
+Allow: /
+
+# ChatGPT Search
+User-agent: OAI-SearchBot
+Allow: /
+
+# ChatGPT user-triggered browsing
+User-agent: ChatGPT-User
+Allow: /
+
+# OpenAI model training crawler
+# 暂时关闭
+User-agent: GPTBot
+Disallow: /
+
+
+# Claude Search
+User-agent: Claude-SearchBot
+Allow: /
+
+# Claude User
+User-agent: Claude-User
+Allow: /
+
+User-agent: ClaudeBot
+Disallow: /
+
+# General crawlers
+User-agent: *
+Allow: /
+
+# Sitemap
+Sitemap: https://fcnbuy.com/sitemap.xml

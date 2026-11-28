@@ -1,0 +1,1 @@
+import{K as e}from"./CZgMMK0F.js";var t=()=>e().$device;export{t};

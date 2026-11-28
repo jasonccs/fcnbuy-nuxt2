@@ -1,0 +1,1 @@
+import{ir as e}from"./AGcrDPWG.js";import"./CZgMMK0F.js";import{It as t,Mt as n}from"./DdSMLsO-.js";import{i as r}from"./DflTUlro.js";var i=e=>e;function a(e){n(()=>{window.addEventListener(`scroll`,e)}),t(()=>{window.removeEventListener(`scroll`,e)})}function o(t){let n=r();return e(n).currencySymbol}export{i as n,o as r,a as t};

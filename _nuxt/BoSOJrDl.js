@@ -1,0 +1,1 @@
+import{nr as e}from"./AGcrDPWG.js";var t=e(`waybillPackageDetail`,{state:()=>({currentPackage:null}),actions:{setCurrentPackage(e){this.currentPackage=e},clear(){this.currentPackage=null}},getters:{},persist:{key:`waybill_package_detail`,storage:localStorage,paths:[`waybillPackageDetail`]}});export{t};

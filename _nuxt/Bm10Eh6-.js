@@ -1,0 +1,1 @@
+import{ar as e,nr as t}from"./AGcrDPWG.js";import{a as n,i as r}from"./DflTUlro.js";var i={useConfig:t(`config`,{state:()=>{let t=e(`currency`).value;return console.log(`当前的货币`,t,`当前的语言`,e(`language`).value),{currency:t}},getters:{},actions:{}}),useAppConfigStore:r,useUserInfoState:n};export{i as t};

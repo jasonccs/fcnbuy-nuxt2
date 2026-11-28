@@ -1,0 +1,7 @@
+import{B as e,Hn as t,Qn as n,fn as r,st as i,vt as a}from"./DdSMLsO-.js";import{It as o,Jn as s,Pt as c,qn as l,w as u}from"./AGcrDPWG.js";var d={prefix:Math.floor(Math.random()*1e4),current:0},f=Symbol(`elIdInjection`),p=()=>i()?a(f,d):d,m=e=>{let t=p();!s&&t===d&&o(`IdInjection`,`Looks like you are using server rendering, you must provide a id provider to ensure the hydration process to be succeed
+usage: app.provide(ID_INJECTION_KEY, {
+  prefix: number,
+  current: number,
+})`);let r=c();return l(()=>n(e)||`${r.value}-id-${t.prefix}-${t.current++}`)},h=({from:e,replacement:t,scope:i,version:a,ref:s,type:c=`API`},l)=>{r(()=>n(l),n=>{n&&o(i,`[${c}] ${e} is about to be deprecated in version ${a}, please use ${t} instead.
+For more detail, please visit: ${s}
+`)},{immediate:!0})},g=t=>{let n=i();return e(()=>n?.proxy?.$props?.[t])},_=Symbol(`formContextKey`),v=Symbol(`formItemContextKey`),y=(r,i={})=>{let o=t(void 0),s=i.prop?o:g(`size`),c=i.global?o:u(),l=i.form?{size:void 0}:a(_,void 0),d=i.formItem?{size:void 0}:a(v,void 0);return e(()=>s.value||n(r)||d?.size||l?.size||c.value||``)},b=t=>{let r=g(`disabled`),i=a(_,void 0);return e(()=>r.value??n(t)??i?.disabled??!1)};export{h as a,p as c,v as i,y as n,f as o,_ as r,m as s,b as t};

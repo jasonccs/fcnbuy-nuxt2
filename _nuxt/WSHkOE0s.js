@@ -1,0 +1,40 @@
+import{t as e}from"./DWgSaBoc.js";import{t}from"./DNTvTj_q.js";import{$ as n,A as r,B as i,C as a,Hn as o,Kt as s,Mt as c,Pn as l,Qn as u,Rt as d,U as f,V as p,W as m,Wt as h,X as g,Z as _,_n as v,dr as y,fn as b,mr as x,x as S,yn as C}from"./DdSMLsO-.js";import{n as w,t as T}from"./hry5W-dq.js";import{b as E,t as D,y as O}from"#entry";import{t as k}from"./B3LQ4gg_.js";import{h as A,i as j}from"./DflTUlro.js";import{t as M}from"./Bm10Eh6-.js";import{ar as N,cr as P,n as F,s as I,t as L}from"./AGcrDPWG.js";import{t as R}from"./ssZOgtt6.js";import{t as z}from"./5-hJDA3o.js";var B=[`innerHTML`],ee={__name:`VipIcon`,props:{level:{type:Number,default:1}},setup(e){let t=e,n=i(()=>`
+<svg width="58" height="26" viewBox="0 0 48 26"
+xmlns="http://www.w3.org/2000/svg">
+
+  <!-- 渐变背景 -->
+  <defs>
+    <linearGradient id="gold" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FFD700"/>
+      <stop offset="100%" stop-color="#FF8C00"/>
+    </linearGradient>
+  </defs>
+
+  <!-- 圆角矩形 -->
+  <rect
+    x="1"
+    y="1"
+    width="50"
+    height="24"
+    rx="10"
+    ry="10"
+    fill="url(#gold)"
+    stroke="#E6A23C"
+    stroke-width="1"
+  />
+
+  <!-- VIP 文本 -->
+  <text
+    x="24"
+    y="14"
+    text-anchor="middle"
+    fill="#fff"
+    font-size="10"
+    font-weight="bold"
+    dominant-baseline="middle"
+  >
+    VIP ${t.level}
+  </text>
+
+</svg>
+`);return(e,t)=>(d(),m(`div`,{innerHTML:n.value},null,8,B))}},V={key:0,class:`coupon-list grid grid-cols-1 md:grid-cols-2 gap-4`},H={class:`num`},U={class:`text-sm`},W={class:`text`},G={class:`condition line2`},K={class:`data acea-row row-between-wrapper`},q={key:1,class:`mt-5 flex flex-col items-center`},J=Object.assign(D(n({__name:`Coupon`,props:{couponType:{}},emits:[`use`],setup(e,{emit:t}){let{t:n}=E(),a=i(()=>M.useAppConfigStore().currencySymbol),s=e,l=o([]),v=o(1),S=o(20),w=o(!1),T=o(!1),D=o(`loading`);b(()=>s.couponType,e=>{l.value=[],v.value=1,T.value=!1,w.value=!1,D.value=`loading`,O()},{immediate:!0}),c(async()=>{});async function O(){w.value||T.value||(w.value=!0,await L(`/api/front/coupon/list`,{page:v.value,limit:S.value,type:s.couponType}).then(e=>{if(e?.code===200){let t=e?.data?.list||[];l.value=t,v.value===1&&!t.length&&(D.value=n(`usercenter.no-unused-coupons`))}}).catch(e=>{console.log(`error`,e)}).finally(()=>{T.value=!1,w.value=!1}))}function j(e){return[`unusable`,`overdue`,`notStart`].includes(e.validStr)}function N(e){return{usable:n(`usercenter.unused-coupon`),unusable:n(`usercenter.used-coupon`),overdue:n(`usercenter.no-expired-coupons`),notStart:n(`usercenter.notStart-coupon`)}[e]}return(e,t)=>{let i=k,o=A;return C((d(),m(`div`,null,[l.value.length>0?(d(),m(`div`,V,[(d(!0),m(r,null,h(l.value,e=>(d(),m(`div`,{class:`item p-4 pt-1 justify-start acea-row row-center-wrapper`,key:e.id},[p(`div`,{class:y([`money`,j(e)?`moneyGray`:``])},[p(`div`,null,[g(x(a.value),1),p(`text`,H,x(Number(e.money)),1)]),p(`div`,U,x(u(n)(`payment.couponFull`))+x(a.value)+x(Number(e.minPrice))+` `+x(u(n)(`payment.couponAvailable`)),1)],2),p(`div`,W,[p(`div`,G,[p(`span`,null,x(e.name),1)]),p(`div`,K,[p(`div`,null,x(e.useStartTimeStr)+`~`+x(e.useEndTimeStr),1),p(`div`,{class:y([`bnt hidden`,j(e)?`gray`:`bg-color`])},x(N(e.validStr)),3)])])]))),128))])):f(``,!0),l.value.length?f(``,!0):(d(),m(`div`,q,[_(i,{description:u(n)(`usercenter.no-unused-coupons`)},null,8,[`description`])]))])),[[o,w.value]])}}}),[[`__scopeId`,`data-v-6e5091ea`]]),{__name:`Coupon`}),Y={class:`w-full px-3 md:px-6`},X={class:`flex flex-col lg:flex-row w-full lg:w-4/5 mx-auto gap-2`},Z={class:`w-full mt-4 lg:mt-10`},Q={class:`bg-[#fcf6fd] p-1 md:p-3 rounded-2xl mb-4`},te={class:`flex flex-col lg:flex-row lg:items-center lg:justify-between gap-4`},ne={class:`w-[60px] h-[60px] sm:w-[70px] sm:h-[70px] md:w-[80px] md:h-[80px] rounded-full overflow-hidden border-2 border-white shadow flex-shrink-0`},re={key:0,class:`flex-1 min-w-0`},ie={class:`text-base sm:text-lg md:text-xl font-bold truncate`},ae={class:`text-xs md:text-sm text-gray-500 mt-1`},oe={class:`flex items-center text-xs md:text-sm text-gray-500 mt-1`},se={class:`bg-white rounded-xl border shadow px-3 md:px-3 py-3 md:py-4 flex flex-col md:flex-row md:items-center gap-3 md:gap-4 w-full lg:w-auto md:min-h-[64px]`},$={class:`flex flex-row items-center gap-2 w-full md:flex-1 md:mr-8 min-w-0`},ce={class:`min-w-0 truncate text-sm md:text-base text-gray-600`},le={class:`ml-auto shrink-0 whitespace-nowrap tabular-nums text-right text-xl md:text-2xl font-bold text-gray-900`},ue={class:`flex md:w-auto shrink-0`},de={class:`flex flex-col md:flex-row md:items-center md:justify-between gap-3 mb-6`},fe={class:`w-full md:w-auto overflow-x-auto scrollbar-hide`},pe={class:`flex border rounded-lg overflow-hidden h-[40px] md:w-auto`},me=[`placeholder`],he=D(n({__name:`index`,setup(n){let{t:r}=E(),h=j(),y=P(`userInfo`,()=>null),b=N(`userInfo`);if(!y.value&&b.value)try{y.value=typeof b.value==`string`?JSON.parse(b.value):b.value}catch{y.value=null}o(``);let D=o(`usable`),k=o(!1);i(()=>h.currencySymbol||`$`),i(()=>{if(!y.value)return null;let e=Number(y.value?.level||0);return e>=0&&e<=6?`/assets/icons/vip/vip${e}.svg`:null}),o([]);let A=async()=>{let e=await z();e&&(y.value=e),I.success(r(`usercenter.recharge-success`))},M=o(``),L=o(!1),B=async()=>{if(!M.value.trim())I.warning(r(`payment.couponInputRequired`));else{L.value=!0;try{let e=await F(`/api/Coupons/exchange`,{coupon_code:M.value.trim()});e?.code===200?(I.success(r(`payment.couponSuccess`)),M.value=``):I.error(e?.message||r(`payment.couponFailed`))}catch{I.error(r(`payment.couponFailed`))}finally{L.value=!1}}},V=e=>{I.info(r(`usercenter.coupon-function-pending`))};return c(async()=>{await z(!0)}),(n,i)=>{let o=e,c=t,h=ee,b=s(`RouterLink`),E=T,j=w,N=O,P=J,F=R;return d(),m(`div`,Y,[p(`div`,X,[_(o),p(`div`,Z,[p(`div`,Q,[p(`div`,te,[_(b,{class:`flex items-center gap-3 sm:gap-4 w-full lg:w-auto`,to:`/userCenter/account`},{default:v(()=>[p(`div`,ne,[_(c,{placeholder:`/assets/images/user-avatar.png`,loading:`lazy`,src:u(y)?.avatar,class:`w-full h-full object-cover`,width:`80`,height:`80`},null,8,[`src`])]),u(y)?(d(),m(`div`,re,[p(`h2`,ie,x(u(y)?.nickname||`unknown`),1),p(`p`,ae,`ID: `+x(u(y)?.uid||`-`),1),p(`div`,oe,[_(h,{level:u(y)?.level||0,class:`mr-1 h-[16px] md:h-[20px]`},null,8,[`level`]),g(` `+x(u(y)?.vipName||`-`),1)])])):f(``,!0)]),_:1}),p(`div`,se,[p(`div`,$,[i[4]||=p(`span`,{class:`icon-[zondicons--wallet] text-fuchsia-900 text-2xl md:text-2xl`},null,-1),p(`span`,ce,x(u(r)(`usercenter.account-balance`)),1),p(`span`,le,` ¥`+x(u(y)?.nowMoney||0),1)]),p(`div`,ue,[p(`button`,{onClick:i[0]||=e=>k.value=!0,class:`flex-1 md:flex-none rounded-lg bg-fuchsia-800 text-white px-4 sm:px-6 py-2.5 text-center text-sm leading-none transition-colors hover:bg-fuchsia-900`},x(u(r)(`usercenter.recharge`)),1)])])])]),p(`div`,de,[p(`div`,fe,[_(j,{modelValue:u(D),"onUpdate:modelValue":i[1]||=e=>l(D)?D.value=e:null,class:`w-full md:w-auto`},{default:v(()=>[_(E,{label:u(r)(`usercenter.unused-coupon`),name:`usable`,class:`text-sm md:text-base`},null,8,[`label`]),_(E,{label:u(r)(`usercenter.used-coupon`)+` | `+u(r)(`usercenter.expired-coupon`),name:`unusable`,class:`text-sm md:text-base`},null,8,[`label`])]),_:1},8,[`modelValue`])]),p(`div`,pe,[C(p(`input`,{"onUpdate:modelValue":i[2]||=e=>l(M)?M.value=e:null,type:`text`,placeholder:u(r)(`usercenter.account.coupon-placeholder`),class:`flex-1 md:w-1/4 px-3 text-sm outline-none bg-transparent`,onKeyup:a(B,[`enter`])},null,40,me),[[S,u(M)]]),_(N,{type:`warning`,loading:u(L),onClick:B,class:`!bg-[#86198f] !border-[#86198f] !rounded-none px-4 md:px-5 h-full whitespace-nowrap`},{default:v(()=>[g(x(u(r)(`usercenter.account.exchange`)),1)]),_:1},8,[`loading`])])]),_(P,{couponType:u(D),onUse:V,class:`w-full`},null,8,[`couponType`])])]),_(F,{modelValue:u(k),"onUpdate:modelValue":i[3]||=e=>l(k)?k.value=e:null,isWithdraw:!1,onSuccess:A},null,8,[`modelValue`])])}}}),[[`__scopeId`,`data-v-047a4763`]]);export{he as default};

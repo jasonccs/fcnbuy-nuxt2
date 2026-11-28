@@ -1,0 +1,1 @@
+import{ar as e,cr as t}from"./AGcrDPWG.js";var n=()=>{let n=e(`spreadPid`,{maxAge:432e3,sameSite:`lax`,path:`/`}),r=t(`spreadPid`,()=>{let e=Number(n.value);return Number.isNaN(e)?null:e});return{spreadPid:r,setSpreadPid:e=>{r.value=e,n.value=e},clearSpreadPid:()=>{r.value=null,n.value=null}}};export{n as t};

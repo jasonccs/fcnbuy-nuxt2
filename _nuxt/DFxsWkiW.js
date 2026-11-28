@@ -1,0 +1,1 @@
+var e=new URL(`no-data.CJRGAlqD.svg`,import.meta.url).href;export{e as t};

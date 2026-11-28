@@ -1,0 +1,11 @@
+{
+    "result": 1,
+    "info": "成功",
+    "version": "3.8.2.20220202",
+    "serviceList": [
+        "giteeAI",
+        "translate.service",
+        "client.edge",
+        "siliconflow"
+    ]
+}

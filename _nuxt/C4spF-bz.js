@@ -1,0 +1,1 @@
+var e=`data:image/svg+xml,%3csvg%20fill='none'%20stroke='white'%20viewBox='0%200%2024%2024'%20xmlns='http://www.w3.org/2000/svg'%20role='img'%20aria-label='Check%20mark%20icon'%20%3e%3cpath%20stroke-linecap='round'%20stroke-linejoin='round'%20stroke-width='3'%20d='M5%2013l4.5%204.5L19%206.5'%20/%3e%3c/svg%3e`;export{e as t};
